@@ -1,0 +1,5 @@
+{
+  "name": "Background Magic",
+  "description": "AI-powered background replacement tool using Gemini 2.5 Flash Image. Upload a photo and instantly transport your subjects to a new world.",
+  "requestFramePermissions": []
+}
